@@ -14,15 +14,15 @@
     },
     {
       "capability": "reader",
-      "description": "阅读 3.25 原版引擎（GPL-3.0）：书源/订阅源规则、Rhino JS、登录/cookie、封面解码一比一原版。v2.0.4 与 2.0.3 引擎载荷一致，仅升版配合 356 壳宿主放行 legado-assets.zip 资源包（355 壳装不上 2.0.3）。须先装 356 壳再更新本插件。",
+      "description": "阅读 3.25 原版引擎（GPL-3.0）：书源/订阅源规则、Rhino JS、登录/cookie、封面解码一比一原版。v2.0.5 JS全局系统补齐(infoMap跨调用持久)、误标下载型源目录修复、章节字段回递、封面选项头、图片分因错误码。须先装 358 壳再更新本插件。",
       "id": "com.fuzi.plugin.legado",
       "minSdk": 24,
       "name": "Legado 书源",
-      "sha256": "4c2eb22a7677f024e44aa6cd2df84d66c97bb65ac6dd302d0f8e0cbc38db0f2e",
-      "size": 9100817,
-      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/legado-v2.0.4/legado-plugin-v2.0.4.fpm",
-      "version": "2.0.4",
-      "versionCode": 6
+      "sha256": "218020aa0a601972f04156339931bcacdf2b65e4f628c6806ce5636c869a8fd1",
+      "size": 9105857,
+      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/legado-v2.0.5/legado-plugin-v2.0.5.fpm",
+      "version": "2.0.5",
+      "versionCode": 7
     },
     {
       "capability": "drive",
