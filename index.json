@@ -14,15 +14,15 @@
     },
     {
       "capability": "reader",
-      "description": "阅读 3.25 原版引擎（GPL-3.0）：书源/订阅源规则、Rhino JS、登录/cookie、封面解码一比一原版。v2.0.6 章节原址/variable回查、漫画多图全量抽取。须先装 359 壳再更新本插件。",
+      "description": "阅读 3.25 原版引擎（GPL-3.0）：书源/订阅源规则、Rhino JS、登录/cookie、封面解码一比一原版。v2.0.7 漫画图头cookie合并、总章数回填、XH发布页header/跳转规则求值。须先装 360 壳再更新本插件。",
       "id": "com.fuzi.plugin.legado",
       "minSdk": 24,
       "name": "Legado 书源",
-      "sha256": "8c716cec0766683a80bb8ce997378757ba07348b26a35c9f437c088e56a2de36",
-      "size": 9106051,
-      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/legado-v2.0.6/legado-plugin-v2.0.6.fpm",
-      "version": "2.0.6",
-      "versionCode": 8
+      "sha256": "37bbbcef733aa01d7acf6b806f263e3164329f18648a37a077cf0fad34e8128b",
+      "size": 9108497,
+      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/legado-v2.0.7/legado-plugin-v2.0.7.fpm",
+      "version": "2.0.7",
+      "versionCode": 9
     },
     {
       "capability": "drive",
