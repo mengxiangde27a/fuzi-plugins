@@ -14,15 +14,15 @@
     },
     {
       "capability": "reader",
-      "description": "阅读 3.25 原版引擎（GPL-3.0）：书源/订阅源规则、Rhino JS、登录/cookie、封面解码一比一原版。v2.0.9：infoMap.save 持久化、漫画逐图头取图、DNS 劫持错误分类、番茄绑定面。须先装 362 壳再更新本插件。",
+      "description": "阅读 3.25 原版引擎（GPL-3.0）：书源/订阅源规则、Rhino JS、登录/cookie、封面解码一比一原版。v2.1.0：漫画非绝对图址经插件取图、字节路瞬时失败重试、发现页浏览器动作。须先装 363 壳再更新本插件。",
       "id": "com.fuzi.plugin.legado",
       "minSdk": 24,
       "name": "Legado 书源",
-      "sha256": "9067e66f7e88a663ee61a04511775430541da03bc0c1f72434ce8ea9afeca798",
-      "size": 9124033,
-      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/legado-v2.0.9/legado-plugin-v2.0.9.fpm",
-      "version": "2.0.9",
-      "versionCode": 11
+      "sha256": "083020ea9638430f509e4adb956d048a0e05be13f39e4efa2018df23dafb7371",
+      "size": 9126526,
+      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/legado-v2.1.0/legado-plugin-v2.1.0.fpm",
+      "version": "2.1.0",
+      "versionCode": 12
     },
     {
       "capability": "drive",
@@ -35,6 +35,18 @@
       "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/drive-v1.0.5/drive-plugin-v1.0.5.fpm",
       "version": "1.0.5",
       "versionCode": 6
+    },
+    {
+      "capability": "drama",
+      "description": "黄果短剧：AI短剧/漫剧/换脸/魔改分类、榜单、专题、搜索、选集播放，镜像线路检测与自动选线，登录同步收藏。未登录可浏览播放。须配 363 壳。",
+      "id": "com.fuzi.plugin.drama",
+      "minSdk": 24,
+      "name": "黄果短剧",
+      "sha256": "75eb4a00b558247bfbd409696d27eb7c723493c358ae73adff5964ab83771a7e",
+      "size": 47209,
+      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/huangguo-v1.0.0/huangguo-plugin-v1.0.0.fpm",
+      "version": "1.0.0",
+      "versionCode": 1
     }
   ],
   "version": 1
