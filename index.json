@@ -26,15 +26,15 @@
     },
     {
       "capability": "drive",
-      "description": "网盘：一个插件多家驱动，夸克/阿里云盘/百度网盘/115四家（扫码登录、全文件浏览搜索、取链播放原链探针不通改转码）。v1.1.0补阿里/百度/115。须先装369壳再更新本插件。",
+      "description": "网盘：一个插件多家驱动，夸克/阿里云盘/百度网盘/115四家（扫码登录、全文件浏览搜索、取链播放原链探针不通改转码）。v1.1.1修百度转码JSON解析（adToken二段/地址字段/PCS形态）、原链403换UA复探不回落死链。须先装370壳再更新本插件。",
       "id": "com.fuzi.plugin.drive",
       "minSdk": 24,
       "name": "网盘",
-      "sha256": "5354aa0a5fc898a7f8a605f99a30fd9099f12b3e8be099b5eaedf9d8846c9419",
-      "size": 57411,
-      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/drive-v1.1.0/drive-plugin-v1.1.0.fpm",
-      "version": "1.1.0",
-      "versionCode": 7
+      "sha256": "abafb7529a990a53946723ad90c69a396e5b3d018f7b6c5ccb0781332a3b146f",
+      "size": 59668,
+      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/drive-v1.1.1/drive-plugin-v1.1.1.fpm",
+      "version": "1.1.1",
+      "versionCode": 8
     },
     {
       "capability": "drama",
