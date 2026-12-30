@@ -14,15 +14,15 @@
     },
     {
       "capability": "reader",
-      "description": "阅读 3.25 原版引擎（GPL-3.0）：书源/订阅源规则、Rhino JS、登录/cookie、封面解码一比一原版。v2.1.1：漫画 fetchImage 现取头落盘缓存并发闸4去预载403重试、detailEmpty 改严清毒、emptyToc 人话、备份 cookie 导入、UA 原版可配、U酷媒体回传。须先装 364 壳再更新本插件。",
+      "description": "阅读 3.25 原版引擎（GPL-3.0）：书源/订阅源规则、Rhino JS、登录/cookie、封面解码一比一原版。v2.1.2 配 365 壳：漫画首章 durChapterIndex=0 不被旧位置顶掉，首章内部有界重试在壳侧。须先装 365 壳再更新本插件。",
       "id": "com.fuzi.plugin.legado",
       "minSdk": 24,
       "name": "Legado 书源",
-      "sha256": "d23aa6711182925d406125544c5ffcd5b9871efd57ca2b1f1eb865a452eb8047",
-      "size": 9132009,
-      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/legado-v2.1.1/legado-plugin-v2.1.1.fpm",
-      "version": "2.1.1",
-      "versionCode": 13
+      "sha256": "931fe4c284a34fcc1ee23b07653ee79b5a3a57fc29801d1067c44dce43eaf83d",
+      "size": 9131891,
+      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/legado-v2.1.2/legado-plugin-v2.1.2.fpm",
+      "version": "2.1.2",
+      "versionCode": 14
     },
     {
       "capability": "drive",
@@ -38,15 +38,15 @@
     },
     {
       "capability": "drama",
-      "description": "黄果短剧：AI短剧/漫剧/换脸/魔改分类、榜单、专题、搜索、选集播放，镜像线路检测与自动选线，登录同步收藏。未登录可浏览播放。v1.0.1 配 364 壳：标题返回保位、封面线程池、选集 row、线路弹窗原地更新。",
+      "description": "黄果短剧：AI短剧/漫剧/换脸/魔改分类、榜单、专题、搜索、选集播放，镜像线路检测与自动选线，登录同步收藏。未登录可浏览播放。v1.0.2 配 365 壳：自动选线开关乐观更新、线路弹窗去闪在壳侧。",
       "id": "com.fuzi.plugin.drama",
       "minSdk": 24,
       "name": "黄果短剧",
-      "sha256": "62921990158c718576a8758d3b4458adda4ec06a5244da36817eb9e186f92962",
-      "size": 47208,
-      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/huangguo-v1.0.1/huangguo-plugin-v1.0.1.fpm",
-      "version": "1.0.1",
-      "versionCode": 2
+      "sha256": "80d515015fbfbc035fbc07ea997ebffab81799b0594dd7d96280bee6af717d67",
+      "size": 47210,
+      "url": "https://github.com/mengxiangde27a/fuzi-plugins/releases/download/huangguo-v1.0.2/huangguo-plugin-v1.0.2.fpm",
+      "version": "1.0.2",
+      "versionCode": 3
     }
   ],
   "version": 1
